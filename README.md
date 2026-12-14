@@ -10,7 +10,7 @@ BSM447 Mobil Uygulama Geliştirme dönem ödevi. React Native + Expo ile yapılm
 | **Ek kural** | 1 · Aşağı çekince yenileme |
 | **Kalıcı veri yöntemi** | AsyncStorage (`@react-native-async-storage/async-storage`) |
 | **APK** | [APK'yı indir (Expo EAS Build)](https://expo.dev/accounts/seymaeeroglu/projects/bsm447-odev-G231210062/builds/945399e0-6f4b-450e-bd62-b0f04103ba01) |
-| **Ekran kaydı (≤1 dk)** | Eklenecek |
+| **Ekran kaydı (≤1 dk)** | [Ekran kaydını izle (Google Drive)](https://drive.google.com/file/d/1hD3GfBB82BZIMLmLp_L5jdKUM8UrZJiU/view?usp=sharing) |
 
 ## Ekran görüntüleri
 
